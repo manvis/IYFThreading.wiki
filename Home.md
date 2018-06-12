@@ -1,1 +1,1 @@
-Welcome to the IYFThreading wiki!
+The IYFThreading library contains a C++11 thread pool and profiler that knows how to draw its results in [Ocornut's Dear ImGui](https://github.com/ocornut/imgui), you may draw the recorded data directly.
